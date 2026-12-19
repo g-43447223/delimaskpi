@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hub DELIMa SKPI</title>
+<meta name="description" content="Hub DELIMa SK Pulau Indah: satu pintu ke Google Classroom, Portal DELIMa, bahan pembelajaran digital, ruang ibu bapa dan e-File DELIMa.">
+<meta name="theme-color" content="#3b82f6">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/hub.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="grid"></div>
+  <svg class="litar" preserveAspectRatio="none" viewBox="0 0 1200 800" fill="none" stroke="currentColor" stroke-width="1.4">
+    <path d="M0 140h180l40 40h160"/><circle cx="384" cy="180" r="5"/>
+    <path d="M1200 220h-200l-40-40H820"/><circle cx="816" cy="180" r="5"/>
+    <path d="M0 520h120l50-50h120"/><circle cx="294" cy="470" r="5"/>
+    <path d="M1200 600h-150l-50 50H880"/><circle cx="876" cy="650" r="5"/>
+    <path d="M60 0v80l40 40"/><path d="M1140 800v-90l-40-40"/>
+  </svg>
+  <div class="swoosh a"></div><div class="swoosh b"></div>
+</div>
+
+<a class="ticker" id="ticker" hidden><span class="dot"></span><span id="tickerText"></span></a>
+
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Laman utama">
+    <img id="logo" src="assets/logo.png" alt="Logo sekolah">
+    <div><b id="namaPortal">Hub DELIMa SKPI</b><small id="slogan">SK Pulau Indah</small></div>
+  </a>
+  <div class="actions">
+    <a class="icon-btn glass" id="homeBtn" href="./" aria-label="Kembali ke slaid utama">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2 2.5 11h2.7v9.3h5.3v-6h3v6h5.3V11h2.7z"/></svg>
+    </a>
+    <button class="icon-btn glass" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="laci">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-label="Carousel aplikasi">
+    <p class="eyebrow" id="eyebrow">&nbsp;</p>
+    <h1 class="title" id="title">Hub DELIMa</h1>
+    <div class="carousel" aria-roledescription="carousel">
+      <button class="nav prev glass" id="prev" type="button" aria-label="Slaid sebelum">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <div class="track" id="track" tabindex="0" aria-live="polite"></div>
+      <button class="nav next glass" id="next" type="button" aria-label="Slaid seterusnya">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+    <div class="tabs-wrap">
+      <nav class="tabs glass" id="tabs" role="tablist" aria-label="Pilih bahagian"><span class="tab-ind" id="tabInd"></span></nav>
+    </div>
+  </section>
+
+  <section class="panel glass" id="panel" aria-live="polite">
+    <div class="panel-head">
+      <span class="panel-ikon" id="panelIkon"></span>
+      <div><h2 id="panelTajuk"></h2><p class="panel-sub" id="panelSub"></p></div>
+    </div>
+    <p class="panel-desc" id="panelDesc"></p>
+    <div class="apps" id="apps"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <nav>
+    <a class="glass" href="efile.html">📁 e-File DELIMa</a>
+    <a class="glass" href="https://g-43447223.github.io/SSO-DELIMa/ibubapa.html" target="_blank" rel="noopener">👨‍👩‍👧 Hub Ibu Bapa</a>
+    <a class="glass" href="https://g-43447223.github.io/SSO-DELIMa/panduan.html" target="_blank" rel="noopener">🧭 Panduan</a>
+  </nav>
+  <p id="tekskaki"></p>
+  <p id="hakcipta"></p>
+</footer>
+
+<div class="laci" id="laci">
+  <div class="tirai"></div>
+  <div class="isi glass" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="icon-btn glass tutup" type="button" aria-label="Tutup menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <h3>Bahagian</h3>
+    <div id="laciSlaid"></div>
+    <h3>Pautan pantas</h3>
+    <a href="efile.html"><span class="em">📁</span>e-File DELIMa (audit)</a>
+    <a href="https://g-43447223.github.io/SSO-DELIMa/ibubapa.html" target="_blank" rel="noopener"><span class="em">👨‍👩‍👧</span>Hub Ibu Bapa</a>
+    <a href="https://g-43447223.github.io/SSO-DELIMa/semak.html" target="_blank" rel="noopener"><span class="em">🔍</span>Semak ID DELIMa</a>
+    <a href="https://g-43447223.github.io/SSO-DELIMa/panduan.html" target="_blank" rel="noopener"><span class="em">🧭</span>Panduan Log Masuk</a>
+    <a href="https://g-43447223.github.io/SSO-DELIMa/" target="_blank" rel="noopener"><span class="em">🛡️</span>Portal SSO Guru</a>
+  </div>
+</div>
+
+<script src="assets/config.js"></script>
+<script src="assets/data-lalai.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/hub.js"></script>
+</body>
+</html>
